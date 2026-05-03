@@ -3,10 +3,9 @@ const schoolRoutes = require('./routes/schoolRoutes');
 
 const app = express();
 
-// Middleware to parse JSON request bodies
+
 app.use(express.json());
 
-// Register API routes
 app.use('/api', schoolRoutes);
 
 // Base route for health check
